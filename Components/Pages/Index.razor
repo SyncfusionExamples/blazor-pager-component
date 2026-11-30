@@ -1,4 +1,5 @@
 ﻿@page "/"
+@rendermode InteractiveServer
 
 @using Syncfusion.Blazor.Data
 @using Syncfusion.Blazor.Navigations
@@ -7,20 +8,19 @@
 <div class="col-lg-12 control-section sb-property-border">
     @{
         var listData = ListData.Skip(SkipValue).Take(TakeValue).ToList();
-        <SfListView @ref="@List" DataSource="@listData" TValue="DataModel" HeaderTitle="Contacts" ShowHeader="true">
+        <SfListView DataSource="@listData" TValue="DataModel" HeaderTitle="Contacts" ShowHeader="true">
             <ListViewFieldSettings TValue="DataModel" Id="Id" Text="Name"></ListViewFieldSettings>
         </SfListView>
     }
-    <SfPager @ref="@Page" PageSize=5 NumericItemsCount=2 TotalItemsCount=25 ItemClick="Click">
+    <SfPager PageSize="@ItemsPerPage" NumericItemsCount=2 TotalItemsCount=25 ItemClick="Click">
     </SfPager>
 
 </div>
 @code {
-    SfPager Page;
-    public SfListView<DataModel> List { get; set; }
-    public int SkipValue;
-    public int TakeValue = 5;
-    List<DataModel> ListData = new List<DataModel>();
+    private const int ItemsPerPage = 5;
+    private int SkipValue;
+    private int TakeValue = ItemsPerPage;
+    private List<DataModel> ListData = new();
     protected override void OnInitialized()
     {
         base.OnInitialized();
@@ -51,14 +51,14 @@
         ListData.Add(new DataModel { Name = "Nolan, London, UK" });
         ListData.Add(new DataModel { Name = "Jennifer, Redmond, Italy" });
     }
-    public void Click(PagerItemClickEventArgs args)
+    private void Click(PagerItemClickEventArgs args)
     {
-        SkipValue = (args.CurrentPage * Page.PageSize) - Page.PageSize;
-        TakeValue = Page.PageSize;
+        SkipValue = (args.CurrentPage * ItemsPerPage) - ItemsPerPage;
+        TakeValue = ItemsPerPage;
     }
     public class DataModel
     {
-        public string Name { get; set; }
-        public string Id { get; set; }
+        public string Name { get; set; } = string.Empty;
+        public string Id { get; set; } = string.Empty;
     }
 }
