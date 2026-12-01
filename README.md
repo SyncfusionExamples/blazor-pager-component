@@ -13,7 +13,7 @@ The sample showcases a common paging workflow in which user interaction with pag
 - Supports navigation between record sets through Pager UI controls.
 - Illustrates an on-demand data presentation approach.
 - Uses sample data stored within the project's `Data` folder.
-- Includes a dedicated sample page hosted in `Pages/Index.razor`.
+- Includes a dedicated sample page hosted in `Components/Pages/Index.razor`.
 
 ## Prerequisites
 
