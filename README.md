@@ -25,7 +25,7 @@ The sample showcases a common paging workflow in which user interaction with pag
 **Visual Studio 2022**
 
 1. Clone or download the repository.
-2. Open `CreatingPagerComponent.sln` or the project folder.
+2. Open `CreatingPagerComponent.sln`.
 3. Restore all NuGet packages.
 4. Build the solution.
 5. Run the application using `Ctrl+F5`.
@@ -33,18 +33,21 @@ The sample showcases a common paging workflow in which user interaction with pag
 **Visual Studio Code**
 
 1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal in the project folder.
+2. Open the integrated terminal.
+3. Ensure you are in the repository root directory, where `CreatingPagerComponent.csproj` is located.
+4. Restore project dependencies:
 
 ```bash
 dotnet restore
 ```
-3. Run the application:
+
+5. Run the application:
 
 ```bash
 dotnet run
 ```
 
-4. Open the URL displayed in the terminal after the application starts.
+6. Open the URL displayed in the terminal after the application starts.
 
 ## Support and Feedback
 
