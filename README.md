@@ -13,12 +13,12 @@ The sample showcases a common paging workflow in which user interaction with pag
 - Supports navigation between record sets through Pager UI controls.
 - Illustrates an on-demand data presentation approach.
 - Uses sample data stored within the project's `Data` folder.
-- Includes a dedicated sample page hosted in `Pages/Index.razor`.
+- Includes a dedicated sample page hosted in `Components/Pages/Index.razor`.
 
 ## Prerequisites
 
-- [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or [Visual Studio Code](https://code.visualstudio.com/)
-- [.NET SDK](https://dotnet.microsoft.com/en-us/download/dotnet) compatible with the project's target framework
+- [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or later, or [Visual Studio Code](https://code.visualstudio.com/)
+- [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
 
 ## How to Run the Project
 
@@ -34,11 +34,7 @@ The sample showcases a common paging workflow in which user interaction with pag
 
 1. Open the repository folder in Visual Studio Code.
 2. Open the integrated terminal.
-3. Navigate to the `CreatingPagerComponent` project directory.
-
-```bash
-cd CreatingPagerComponent
-```
+3. Ensure you are in the repository root directory, where `CreatingPagerComponent.csproj` is located.
 4. Restore project dependencies:
 
 ```bash
